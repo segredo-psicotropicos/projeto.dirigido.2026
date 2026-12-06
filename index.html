@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entre riscos e benefícios: o segredo dos psicotrópicos</title>
+<style>
+:root{--bg:#f8efe5;--card:#fffaf4;--tx:#1b1664;--mut:#55548a;--ac:#fb8533;--ac2:#6bab5f;--pk:#fbc4bf;--bd:#ecd9c6;--ok:#16a34a;--no:#dc2626;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14113a;--card:#1d1950;--tx:#fbefe3;--mut:#c4bde0;--bd:#38327a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Montserrat,sans-serif}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;overflow-x:auto;padding:12px 16px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+nav a{white-space:nowrap;color:var(--tx);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:99px}nav a:hover{background:var(--ac);color:#fff}
+section{max-width:980px;margin:0 auto;padding:72px 20px}
+h2{font:700 clamp(26px,4vw,38px)/1.2 "Playfair Display",serif;margin:0 0 8px}h2 span{color:var(--ac)}
+.lead{color:var(--mut);max-width:680px}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;color:#fff;background:radial-gradient(circle at 20% 20%,#7c5cff 0,transparent 45%),radial-gradient(circle at 80% 70%,#00b8a9 0,transparent 40%),#1a1240;padding:40px 20px;position:relative;overflow:hidden}
+.hero small{letter-spacing:.25em;text-transform:uppercase;opacity:.8}
+.hero h1{font:700 clamp(38px,8vw,92px)/1.02 "Playfair Display",serif;margin:16px 0}
+.hero p{max-width:620px;margin:0 auto;opacity:.9}
+.pill{position:absolute;width:60px;height:24px;border-radius:99px;background:linear-gradient(90deg,#fff 50%,#ffd166 50%);opacity:.18;animation:fl 9s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-26px) rotate(25deg)}}
+.tip{position:relative;display:inline-block;border-bottom:3px dotted #ffd166;cursor:help;color:#ffd166}
+.tip .bx{position:absolute;left:50%;top:105%;width:min(340px,80vw);transform:translate(-50%,10px);opacity:0;pointer-events:none;transition:.3s;background:#fff;color:#241d3a;font:400 15px/1.5 Montserrat,sans-serif;padding:14px 16px;border-radius:14px;box-shadow:0 12px 40px #0006;z-index:5;text-align:left}
+.tip:hover .bx,.tip:focus .bx{opacity:1;transform:translate(-50%,0)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:22px}
+.def{border-left:5px solid var(--ac2);padding:12px 18px;margin:20px 0;background:var(--card);border-radius:0 14px 14px 0;font-size:18px}
+.chart{display:flex;align-items:flex-end;gap:18px;height:260px;margin-top:24px;padding:0 10px}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative}
+.bar i{display:block;width:100%;max-width:90px;border-radius:12px 12px 0 0;background:linear-gradient(var(--ac),var(--ac2));transition:.3s;height:0}
+.bar:hover i{filter:brightness(1.2);transform:scaleX(1.06)}
+.bar b{font-size:13px}.bar span{font-size:13px;color:var(--mut);margin-top:6px}
+.bar .bx{position:absolute;bottom:60%;left:50%;transform:translateX(-50%);width:210px;background:var(--tx);color:var(--bg);padding:10px 12px;border-radius:12px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:3}
+.bar:hover .bx,.bar:focus .bx{opacity:1}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.field{position:relative;height:420px;margin-top:24px;border-radius:24px;background:radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--ac) 14%,transparent),transparent 70%)}
+.bal{position:absolute;transform:translate(-50%,-50%);border:0;border-radius:50%;width:112px;height:112px;color:#fff;font:700 15px "Playfair Display",serif;cursor:pointer;box-shadow:0 10px 30px #0004;animation:fl 7s ease-in-out infinite;transition:.2s}
+.bal:hover{scale:1.12}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tabs button,.btn{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:8px 16px;border-radius:99px;cursor:pointer;font:inherit;font-size:14px}
+.tabs button.on,.btn.pri{background:var(--ac);color:#fff;border-color:var(--ac)}
+.links a{display:inline-block;margin:6px 10px 0 0;color:var(--ac);font-size:14px}
+select{font:inherit;padding:10px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);width:100%;max-width:260px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.res{margin-top:12px;padding:16px;border-radius:14px;background:color-mix(in srgb,var(--ac) 10%,var(--card));display:none}
+.more{display:none;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:16px}
+.more a{display:block;padding:12px 14px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);text-decoration:none}
+.more a:hover{border-color:var(--ac)}.more small{display:block;color:var(--mut)}
+.opt{display:block;width:100%;text-align:left;margin:8px 0}
+.fb{display:none;margin-top:12px;padding:14px;border-radius:12px}
+.fb.ok{background:#16a34a22;border-left:4px solid var(--ok)}.fb.no{background:#dc262622;border-left:4px solid var(--no)}
+.prog{height:6px;border-radius:9px;background:var(--bd);margin-bottom:16px}.prog i{display:block;height:100%;background:var(--ac2);border-radius:9px;width:0;transition:.4s}
+footer{text-align:center;padding:40px 20px;color:var(--mut);font-size:14px;border-top:1px solid var(--bd)}
+nav{align-items:center;background:var(--card);padding:10px 24px}nav .brand{font:700 17px "Playfair Display",serif;margin-right:auto;padding-left:0}nav .brand:hover{background:none;color:var(--ac)}nav .ct{background:var(--ac);color:#fff}
+.hero{display:block;min-height:0;text-align:left;color:var(--tx);background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 12%,var(--bg)),var(--bg));padding:0}
+.hw{max-width:1040px;margin:0 auto;padding:72px 20px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(32px,5vw,58px)}.hero p{margin:0;opacity:1;color:var(--mut)}.hero small{color:var(--ac)}
+.tip{color:var(--ac);border-color:var(--ac2)}.art{display:grid;place-items:center}.art svg{width:100%;max-width:340px;filter:drop-shadow(0 20px 30px #6d4aff40)}
+@media(max-width:760px){.hw{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:20px}.grid h3,.num h3{margin:4px 0}.grid p,.num p{margin:0;color:var(--mut);font-size:15px}
+.num b.n{font:700 34px "Playfair Display",serif;color:var(--ac2)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 18px;margin-top:10px}summary{cursor:pointer;font-weight:600}details p{color:var(--mut);margin:10px 0 0}
+.alt{background:var(--card);border-block:1px solid var(--bd)}.alt>div{max-width:980px;margin:0 auto;padding:72px 20px}
+body{font-family:Montserrat,sans-serif}h1,h2,h3,nav .brand,.bal,.num b.n{font-family:"Playfair Display",serif}button,input,select,summary{font-family:Montserrat,sans-serif}
+h2 span,.tip{font-family:inherit;font-weight:700}h2 span{color:var(--ac)}.hero small{font-family:Montserrat,sans-serif;font-weight:600;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--ac2)}
+.hero{position:relative;overflow:hidden}.hero:before{content:"";position:absolute;right:-90px;top:-110px;width:320px;height:300px;border-radius:55% 45% 50% 50%;background:var(--ac)}.hero:after{content:"";position:absolute;left:-90px;bottom:-110px;width:300px;height:260px;border-radius:50%;background:var(--pk)}.hw{position:relative;z-index:1}
+.tabs button.on,.btn.pri,nav .ct{color:#1b1664;font-weight:700}nav a:hover{color:#1b1664}.links a{color:var(--tx);font-weight:600}
+.slogan{font-weight:600;line-height:1.7;color:var(--tx)!important}.slogan b{font-weight:700}
+footer{background:#1f6b3a;color:#fbefe3}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.warn{border-left:5px solid var(--no)}ul.l{margin:8px 0 0;padding-left:20px;color:var(--mut);font-size:15px}ul.l li{margin:4px 0}.card h3{margin:0 0 6px}.card p{margin:6px 0;color:var(--mut);font-size:15px}.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--pk);color:#1b1664;margin-bottom:6px}.src li{margin:8px 0}.src a{color:var(--ac);font-weight:600}
+</style>
+</head>
+<body>
+<nav><a href="#inicio" class="brand">💊 o segredo dos psicotrópicos</a><a href="#o-que-sao">O que são</a><a href="#mais-usados">Mais usados</a><a href="#interacoes">Interações</a><a href="#saiba-mais">Saiba mais</a><a href="#simulador">Simulador</a><a href="#ajuda">Mapa de ajuda</a><a href="#cuidados">Cuidados</a><a href="#glossario">Glossário</a><a href="#fontes">Fontes</a><a href="#ajuda" class="ct">Pedir ajuda</a></nav>
+
+<header class="hero" id="inicio"><div class="hw">
+<div><small>Projeto Dirigido · UFABC · 2026</small>
+<h1>Entre riscos e benefícios:<br>o segredo dos <span class="tip" tabindex="0">psicotrópicos<span class="bx">Medicamentos que atuam no sistema nervoso central e podem alterar humor, sono, ansiedade, percepção e comportamento. Exigem prescrição e acompanhamento profissional.</span></span></h1>
+<p>Informação confiável e sem julgamento para usar esses medicamentos com mais segurança. Passe o mouse (ou toque) na palavra em destaque.</p><p class="slogan" style="margin-top:16px"><b>Conheça</b> o que você toma.<br><b>Cuide</b> de quem você ama.<br><b>Compartilhe</b> o essencial!</p><a class="btn pri" href="#por-que" style="display:inline-block;margin-top:18px;text-decoration:none">Saiba mais</a></div>
+<div class="art"><svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="130" fill="#fbc4bf"/><g transform="rotate(-35 150 150)"><rect x="60" y="118" width="180" height="64" rx="32" fill="#fff" stroke="#1b1664" stroke-width="4"/><path d="M150 118h58a32 32 0 010 64h-58z" fill="#fb8533"/></g><circle cx="80" cy="230" r="22" fill="#6bab5f"/><circle cx="232" cy="72" r="16" fill="#e0574b"/></svg></div></div>
+</header>
+
+<section id="por-que"><h2>Por que esse assunto <span>importa?</span></h2>
+<p class="lead">Os psicotrópicos têm papel importante no tratamento de transtornos mentais e de outras condições clínicas: ajudam a controlar sintomas e a melhorar a qualidade de vida. Quando bem indicados e acompanhados por profissionais, favorecem a estabilidade e o funcionamento do dia a dia.</p>
+<p class="lead">Mas os benefícios andam junto com os riscos. Os efeitos variam conforme o medicamento, a dose e cada pessoa. Usar sem orientação, dividir remédio ou misturar medicamentos ignora contraindicações e interações perigosas. Este site reúne, em linguagem acessível, o que você precisa saber, pensado para estudantes universitários e trabalhadores adultos, mas aberto a todos.</p></section>
+
+<section id="o-que-sao">
+<h2>O que são <span>psicotrópicos</span></h2>
+<div class="def">Medicamentos que atuam no sistema nervoso central e podem alterar humor, sono, ansiedade, percepção e comportamento. Exigem prescrição e acompanhamento profissional.</div>
+<p class="lead">A categoria reúne classes com mecanismos e indicações diferentes. A prescrição depende do diagnóstico, da intensidade dos sintomas e das características de cada pessoa. No Brasil, a exigência de receita e o controle especial seguem a classificação sanitária de cada substância.</p>
+<div class="grid"><div class="card"><h3>Não é sinônimo de droga ilícita</h3><p>Usados com indicação e acompanhamento, são medicamentos como outros: têm benefício comprovado, riscos conhecidos e regras de uso.</p></div><div class="card"><h3>Muito além da psiquiatria</h3><p>Aparecem também no tratamento de epilepsia, dor crônica, enxaqueca, insônia, TDAH e em alguns quadros neurológicos.</p></div><div class="card"><h3>Sintomas, não só diagnósticos</h3><p>O objetivo é reduzir sofrimento e devolver funcionalidade: dormir, trabalhar, estudar e conviver. Em geral funcionam melhor combinados com psicoterapia e hábitos de cuidado.</p></div></div>
+<div class="card" style="margin-top:24px"><b>Mais vendidos no Brasil</b> <span class="lead">(média mensal de unidades, jan/2020 a jul/2021)</span>
+<div class="chart" id="chart"></div>
+<p class="note">Passe o mouse em cada barra para ver os medicamentos da classe. São unidades comercializadas, não pacientes. Os números mostram o peso desses medicamentos no mercado, mas não dizem quantas pessoas os usam nem se o uso foi adequado.</p></div>
+</section>
+
+<section style="padding-top:0"><h2>As principais <span>classes</span></h2>
+<p class="lead">Os psicotrópicos são agrupados pela função que exercem no organismo.</p>
+<div class="grid">
+<div class="card"><span class="tag">Antidepressivos</span><p>Medicamentos usados para tratar a depressão e outros transtornos, como os de ansiedade e o transtorno obsessivo-compulsivo. Atuam regulando os mensageiros químicos do cérebro ligados ao humor.</p></div>
+<div class="card"><span class="tag">Ansiolíticos</span><p>Medicamentos que reduzem a ansiedade e a tensão por acalmar o sistema nervoso. Também são chamados de tranquilizantes.</p></div>
+<div class="card"><span class="tag">Hipnóticos</span><p>Medicamentos que induzem e mantêm o sono, usados no tratamento da insônia.</p></div>
+<div class="card"><span class="tag">Antipsicóticos</span><p>Medicamentos usados para tratar a psicose, quadro com delírios, alucinações e pensamento desorganizado, e também estados de grande agitação. Atuam principalmente sobre a dopamina.</p></div>
+<div class="card"><span class="tag">Estabilizadores de humor</span><p>Medicamentos que mantêm o humor estável, usados para evitar as oscilações entre mania e depressão do transtorno bipolar.</p></div>
+<div class="card"><span class="tag">Estimulantes</span><p>Medicamentos que aumentam a atividade do sistema nervoso central, melhorando a atenção e o controle de impulsos. São usados no TDAH e na narcolepsia.</p></div>
+</div>
+</section>
+
+
+<section id="como-atuam" style="padding-top:0"><h2>Como atuam no <span>cérebro</span></h2>
+<p class="lead">As células nervosas conversam por mensageiros químicos, os neurotransmissores. Estes são os principais.</p>
+<div class="grid">
+<div class="card"><h3>Serotonina</h3><p>Regula o humor, o sono, o apetite e o controle da ansiedade. É associada à sensação de bem-estar.</p></div>
+<div class="card"><h3>Noradrenalina</h3><p>Mantém o estado de alerta, a atenção e a energia. É liberada nas situações de estresse, preparando o corpo para reagir.</p></div>
+<div class="card"><h3>GABA</h3><p>É o principal mensageiro inibidor: reduz a excitação dos neurônios e promove calma, relaxamento muscular e sono.</p></div>
+<div class="card"><h3>Dopamina</h3><p>Envolvida em motivação, prazer e recompensa, além de atenção, movimento e organização do pensamento.</p></div></div>
+</section>
+
+<section id="receita" style="padding-top:0"><h2>Receita e <span>tarjas</span>: o que significam</h2>
+<p class="lead">No Brasil, a Portaria SVS/MS nº 344/1998 e normas posteriores da Anvisa dividem as substâncias controladas em listas. Cada lista define o tipo de receita e como a farmácia deve registrar a venda.</p>
+<div class="grid">
+<div class="card"><span class="tag">Tarja vermelha</span><p>"Venda sob prescrição médica". Precisa de receita, mas em geral sem controle especial.</p></div>
+<div class="card"><span class="tag">Tarja preta</span><p>Medicamento controlado: a receita fica retida na farmácia. A embalagem avisa que o abuso pode causar dependência. Isso não significa que todo medicamento de tarja preta vicie, e sim que exige mais controle.</p></div>
+<div class="card"><span class="tag">Receita azul (lista B)</span><p>Notificação de receita B, usada para ansiolíticos e hipnóticos. É numerada, vale por tempo limitado (30 dias) e só pode ser usada no estado em que foi emitida.</p></div>
+<div class="card"><span class="tag">Receita branca em 2 vias (lista C1)</span><p>Controle especial, usado para a maioria dos antidepressivos, antipsicóticos e estabilizadores de humor. Uma via fica retida na farmácia.</p></div>
+<div class="card"><span class="tag">Receita amarela (lista A)</span><p>Notificação de receita A, usada para estimulantes e analgésicos opioides fortes.</p></div></div>
+<p class="note">As regras mudam com o tempo (prazos, quantidade por receita, receita digital). Confirme as atuais com o farmacêutico ou no site da Anvisa.</p></section>
+
+
+<div class="alt"><div><h2>Efeitos <span>adversos</span></h2><p class="lead">Todo medicamento eficaz pode ter efeitos adversos. Eles variam com a dose, o tempo de uso, as outras doenças e a pessoa, e muitos diminuem nas primeiras semanas. Relatar o que sente permite ajustar dose ou trocar o remédio.</p>
+<div class="grid">
+<div class="card"><h3>Converse com o médico</h3><p>Os efeitos que você sente fazem parte da avaliação do tratamento: mostram como o corpo está respondendo. Conte tudo na consulta, mesmo o que parecer pequeno ou constrangedor.</p></div>
+<div class="card"><h3>Anote o que sente</h3><p>Registre o que aparece, quando começou, a intensidade e a relação com o horário do remédio. Esse diário ajuda o profissional a decidir o que fazer.</p></div>
+<div class="card"><h3>Não ajuste por conta própria</h3><p>Não reduza, aumente nem pare o medicamento por causa de um efeito incômodo. O profissional pode mudar a dose, o horário ou o remédio.</p></div>
+<div class="card"><h3>Retorne nas consultas</h3><p>As reavaliações permitem acompanhar a resposta, pedir exames quando necessário e rever se o tratamento continua adequado.</p></div>
+<div class="card"><h3>Informe tudo que você usa</h3><p>Remédios, chás, suplementos e álcool podem causar ou piorar efeitos por interação. Leve a lista atualizada.</p></div>
+<div class="card warn"><h3>Se for grave, não espere</h3><p>Falta de ar, inchaço no rosto ou nos lábios, convulsão, desmaio, febre alta com rigidez ou pensamentos de se machucar pedem ajuda imediata: SAMU 192, pronto-socorro ou CVV 188.</p></div></div>
+<h2 style="margin-top:40px">Uso inadequado e <span>indiscriminado</span></h2>
+<p class="lead">Uso inadequado é qualquer uso diferente do prescrito: outra dose, outro horário, outra duração ou outra finalidade. Uso indiscriminado é o uso sem critério, sem avaliação profissional, por hábito ou pela ideia de que "não faz mal". Os dois podem causar dependência, intoxicação, interações perigosas e atraso no tratamento correto.</p>
+<div class="grid">
+<div class="num"><b class="n">01</b><h3>Automedicação</h3><p>Usar sem diagnóstico esconde a causa dos sintomas e atrasa o tratamento certo. Existe ainda a idiossincrasia: reação anormal e imprevisível de uma pessoa a uma substância.</p></div>
+<div class="num"><b class="n">02</b><h3>Compartilhar remédios e receitas</h3><p>O medicamento foi escolhido para outra pessoa, com outra história de saúde. Falta de acesso e custo explicam o hábito, por isso falamos sem julgamento. A UBS e o CAPS oferecem atendimento gratuito pelo SUS.</p></div>
+<div class="num"><b class="n">03</b><h3>Álcool e outras substâncias</h3><p>Uma substância altera a ação da outra. O álcool, por exemplo, soma sedação aos calmantes e piora quadros de depressão e ansiedade.</p></div>
+<div class="num"><b class="n">04</b><h3>Mudar a dose ou parar sozinho</h3><p>Tratamentos têm ritmo. Aumentar a dose, tomar a mais "para compensar" ou suspender de repente pode causar intoxicação, abstinência ou volta dos sintomas.</p></div>
+<div class="num"><b class="n">05</b><h3>Uso sem reavaliação</h3><p>Renovar receita antiga sem voltar à consulta mantém o remédio por tempo maior que o necessário. O tratamento precisa ser revisto periodicamente.</p></div>
+<div class="num"><b class="n">06</b><h3>Uso sem indicação clínica</h3><p>Estimulantes "para estudar" não garantem desempenho. Calmantes "para relaxar" ou dormir depois de uma noite agitada também são uso fora da indicação, com risco real.</p></div>
+<div class="num"><b class="n">07</b><h3>Misturas "naturais"</h3><p>Chás, fitoterápicos e suplementos também interagem com os medicamentos e podem aumentar ou reduzir o efeito deles. Natural não significa seguro.</p></div>
+<div class="num"><b class="n">08</b><h3>Compra irregular</h3><p>Comprar sem receita, em sites ou aplicativos não regulamentados, aumenta o risco de produto falsificado ou com dose incorreta.</p></div></div>
+<div class="grid" style="margin-top:20px">
+<div class="card"><h3>Por que acontece?</h3><ul class="l"><li>Pressão por desempenho nos estudos e no trabalho</li><li>Dificuldade de acesso a consulta e a medicamentos</li><li>Estigma, que adia a procura por ajuda</li><li>Crença de que o que ajudou outra pessoa serve para todos</li></ul></div>
+<div class="card"><h3>Sinais de que o uso saiu do controle</h3><ul class="l"><li>Precisar de doses maiores para o mesmo efeito</li><li>Tomar escondido ou mentir sobre a quantidade</li><li>Sentir que não consegue ficar sem o remédio</li><li>Prejuízo no estudo, no trabalho ou nas relações</li></ul></div>
+<div class="card"><h3>O que fazer</h3><ul class="l"><li>Tome só o que foi prescrito para você</li><li>Procure um profissional antes de qualquer mudança</li><li>Peça ajuda sem culpa: UBS ou CAPS</li><li>Confira a origem do medicamento: compre em farmácia com receita</li></ul></div></div></div></div>
+
+<section id="mais-usados">
+<h2>Quais os <span>mais usados</span></h2>
+<p class="lead">Clique em um balão para abrir benefícios, riscos e curiosidades, com links para embasamento.</p>
+<div class="field" id="field"></div>
+<div class="card" id="detail" style="display:none;margin-top:20px"></div>
+</section>
+
+<section id="interacoes">
+<h2>Interações <span>medicamentosas</span></h2>
+<p class="lead">Escolha duas substâncias e veja o que pode acontecer ao combiná-las. É uma explicação geral e educativa; não substitui a avaliação de quem prescreve.</p>
+<div class="card"><div class="row"><select id="ia"></select><select id="ib"></select><button class="btn pri" id="ibtn">Ver interação</button></div><div class="res" id="ires"></div></div>
+</section>
+
+<section id="saiba-mais">
+<h2>Saiba mais</h2>
+<p class="lead">Outros medicamentos que não detalhamos aqui, com acesso à bula.</p>
+<button class="btn pri" id="mbtn" style="margin-top:14px">Saiba mais →</button>
+<div class="more" id="more"></div>
+<div class="card" style="margin-top:22px"><h3 style="margin:0 0 6px">Não achou o seu remédio na lista?</h3><p class="lead" style="margin:0 0 12px">Procure a bula oficial no <b>Bulário Eletrônico da Anvisa</b>, que reúne as bulas de medicamentos registrados no Brasil.</p>
+<div class="grid">
+<div class="num"><b class="n">1</b><p>Digite abaixo o nome do remédio (da caixa ou o princípio ativo) e clique em buscar.</p></div>
+<div class="num"><b class="n">2</b><p>No Bulário, escolha o produto na lista. Pode haver referência, genérico e similar.</p></div>
+<div class="num"><b class="n">3</b><p>Abra a <b>bula do paciente</b> e confira se a concentração e a forma (comprimido, gotas) são as da sua caixa.</p></div>
+<div class="num"><b class="n">4</b><p>Ficou com dúvida? Pergunte ao farmacêutico ou a quem prescreveu. Não altere a dose por conta própria.</p></div></div>
+<div class="row"><input id="bq" placeholder="Ex.: nome do medicamento" aria-label="Nome do medicamento" style="font:inherit;padding:10px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);flex:1;min-width:200px" onkeydown="if(event.key=='Enter')this.nextElementSibling.click()"><button class="btn pri" onclick="var v=document.getElementById('bq').value.trim();window.open(v?BL(v):BUL,'_blank','noopener')">Buscar no Bulário da Anvisa ↗</button></div>
+<p class="note">Você será levado(a) ao site oficial da Anvisa. Se a busca não vier preenchida, digite o nome lá mesmo.</p></div>
+<p class="note">Os links abrem o Bulário Eletrônico da Anvisa já buscando pelo nome do medicamento; escolha a bula do produto que desejar (referência, genérico ou similar).</p>
+</section>
+
+<section id="simulador">
+<h2>Simulador de <span>situações</span></h2>
+<p class="lead">Dez situações do dia a dia, com explicação para cada resposta. Qual seria a sua escolha?</p>
+<div class="card"><div class="prog"><i id="prog"></i></div><div id="sim"></div></div>
+</section>
+
+<section id="ajuda">
+<h2>Mapa de <span>ajuda</span></h2>
+<p class="lead">Quatro perguntas rápidas para indicar caminhos de apoio. Nada é salvo nem enviado.</p>
+<div class="card"><div class="prog"><i id="hprog"></i></div><div id="help"></div></div>
+</section>
+
+<section id="cuidados"><h2><span>Cuidar</span> de quem você ama</h2>
+<p class="lead">Familiares e amigos fazem diferença no tratamento. Ouça sem julgar, ajude a manter consultas e horários. Se perceber mudanças fortes de comportamento, isolamento, falas sobre desesperança ou sinais de abstinência, incentive a procura por um profissional e, se houver risco, busque ajuda imediata.</p>
+<div class="grid"><div class="card"><h3>Pode ajudar</h3><ul class="l"><li>Perguntar como a pessoa está e escutar</li><li>Acompanhar a uma consulta, se ela quiser</li><li>Ajudar com lembretes e organização dos remédios</li></ul></div><div class="card"><h3>Evite</h3><ul class="l"><li>Julgar a pessoa: acolha, com respeito e paciência</li><li>Pressionar a parar o remédio</li><li>Oferecer o seu medicamento</li></ul></div></div></section>
+
+<section><h2>Como usar com mais <span>segurança</span></h2><div class="grid">
+<div class="card"><h3>Siga a prescrição</h3><p>Dose, horário e duração foram pensados para você.</p></div>
+<div class="card"><h3>Não se automedique</h3><p>O que funcionou para outra pessoa pode não servir para você.</p></div>
+<div class="card"><h3>Não compartilhe</h3><p>Contraindicações e interações mudam de pessoa para pessoa.</p></div>
+<div class="card"><h3>Não interrompa sozinho</h3><p>Mesmo que esteja se sentindo melhor.</p></div>
+<div class="card"><h3>Observe seu corpo</h3><p>Relate efeitos novos, sem ignorá-los.</p></div></div></section>
+
+<div class="alt"><div><h2>Mitos, estigma e <span>desinformação</span></h2><p class="lead">O estigma dos transtornos mentais pode atrasar a busca por atendimento. Ideias como “todo psicotrópico causa dependência” alimentam a desinformação: os riscos variam entre classes e medicamentos. Outros mitos comuns: "antidepressivo muda a personalidade", "só quem é fraco precisa" ou "é melhor aguentar do que tomar remédio". A ciência mostra que transtornos mentais são condições de saúde, com causas biológicas, psicológicas e sociais.</p>
+<h2 style="margin-top:40px">Cuidar da saúde mental vai além do <span>remédio</span></h2><p class="lead">Terapia cognitivo-comportamental, atividade física e apoio familiar e psicossocial podem ajudar, sozinhos ou junto com os medicamentos. Não substituem automaticamente o remédio quando ele é necessário; o cuidado deve ser individualizado. Sono regular, redução do álcool e uma rede de apoio entram no pacote.</p></div></div>
+
+<section><h2>Perguntas <span>rápidas</span></h2>
+<details><summary>Todo psicotrópico causa dependência?</summary><p>Não. Os riscos variam entre classes e medicamentos. Os benzodiazepínicos, por exemplo, podem causar dependência física e abstinência.</p></details>
+<details><summary>Posso dividir meu remédio com alguém na mesma situação?</summary><p>Não é recomendado. Outra pessoa pode ter contraindicações e interações que ninguém avaliou.</p></details>
+<details><summary>Posso beber álcool durante o tratamento?</summary><p>O álcool potencializa a sedação da maioria dos psicotrópicos. Converse com seu profissional de saúde.</p></details>
+<details><summary>Posso parar quando me sentir melhor?</summary><p>Qualquer mudança deve ser conversada com um profissional, pois a retirada pode causar sintomas de descontinuação.</p></details>
+<details><summary>Terapia ou exercício substituem o medicamento?</summary><p>Ajudam bastante, mas não substituem automaticamente o remédio quando ele é necessário.</p></details>
+<details><summary>Antidepressivo muda minha personalidade?</summary><p>Não. O objetivo é aliviar sintomas, não mudar quem você é. Se sentir "anestesiamento" emocional, avise o profissional: dose ou medicamento podem ser ajustados.</p></details>
+<details><summary>Por que o antidepressivo demora a fazer efeito?</summary><p>O efeito depende de adaptações graduais do cérebro, por isso costuma levar de 2 a 6 semanas. Nesse período, continue usando e relate dúvidas.</p></details>
+<details><summary>Tarja preta significa que vicia?</summary><p>Significa que o medicamento é controlado e exige receita retida. Alguns têm potencial de dependência, outros não.</p></details>
+<details><summary>Posso tomar com café, chás e suplementos?</summary><p>Cafeína pode piorar ansiedade e insônia. Alguns fitoterápicos interagem de forma importante, como a erva-de-São-João. Pergunte antes.</p></details>
+<details><summary>Posso dirigir em tratamento?</summary><p>Depende do medicamento e de como você reage. Sedativos, hipnóticos e início de tratamento pedem cautela. Converse com o médico.</p></details>
+<details><summary>Quanto tempo dura o tratamento?</summary><p>Varia: de semanas, em hipnóticos e ansiolíticos, a meses ou anos em depressão, bipolaridade e esquizofrenia. A duração é definida e revista com o profissional.</p></details></section>
+
+<section id="glossario"><h2><span>Glossário</span></h2>
+<details><summary>ISRS</summary><p>Inibidores seletivos da recaptação de serotonina, a classe de antidepressivos mais usada.</p></details>
+<details><summary>Meia-vida</summary><p>Tempo que o corpo leva para eliminar metade de uma dose. Define a duração do efeito e a rapidez da retirada.</p></details>
+<details><summary>Interação medicamentosa</summary><p>Alteração do efeito de um medicamento por outro remédio, alimento, bebida ou fitoterápico.</p></details>
+<details><summary>Idiossincrasia</summary><p>Reação anormal e imprevisível de uma pessoa a uma substância.</p></details>
+<details><summary>Efeito rebote</summary><p>Volta dos sintomas, às vezes mais intensos, quando um remédio é interrompido (por exemplo, insônia rebote).</p></details>
+<details><summary>Polifarmácia</summary><p>Uso simultâneo de vários medicamentos, comum em idosos, que eleva o risco de interações.</p></details>
+<details><summary>Posologia</summary><p>Dose, horário e duração do tratamento definidos pela prescrição.</p></details>
+<details><summary>Síndrome serotoninérgica</summary><p>Excesso de serotonina por combinação de substâncias: agitação, tremores, febre e diarreia. É uma emergência.</p></details></section>
+
+<section id="fontes"><h2>Fontes e <span>referências</span></h2>
+<p class="lead">O conteúdo é educativo e resume informações de fontes oficiais e da literatura científica. Consulte-as para se aprofundar.</p>
+<ul class="src"><li><a href="https://www.gov.br/anvisa/pt-br" target="_blank" rel="noopener">Anvisa</a>: Bulário Eletrônico e Portaria SVS/MS nº 344/1998 (substâncias sujeitas a controle especial).</li><li><a href="https://www.gov.br/saude/pt-br" target="_blank" rel="noopener">Ministério da Saúde</a>: Rede de Atenção Psicossocial (CAPS), RENAME e protocolos clínicos.</li><li><a href="https://www.who.int/health-topics/mental-health" target="_blank" rel="noopener">Organização Mundial da Saúde</a>: saúde mental e diretrizes mhGAP.</li><li><a href="https://www.cvv.org.br" target="_blank" rel="noopener">Centro de Valorização da Vida (CVV)</a>: apoio emocional, 188.</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a>: artigos científicos.</li><li>American Geriatrics Society. Beers Criteria (medicamentos potencialmente inapropriados em idosos).</li><li>Bulas dos medicamentos citados, disponíveis no Bulário da Anvisa.</li></ul>
+<p class="note">Este site não faz diagnóstico nem indica doses. Decisões sobre iniciar, mudar ou parar um medicamento são sempre com profissional de saúde.</p></section>
+
+<footer>Site do Projeto Dirigido da UFABC, 2026. Conteúdo educativo para estudantes universitários e trabalhadores adultos; não substitui consulta com profissional de saúde.</footer>
+
+<script>
+var BUL="https://consultas.anvisa.gov.br/#/bulario/",PM="https://pubmed.ncbi.nlm.nih.gov/?term=";function BL(n){return n=="Clonazepam"?"https://consultas.anvisa.gov.br/#/medicamentos/2599200587573/?nomeProduto=rivotril":BUL+"q/?nomeProduto="+encodeURIComponent(n)}
+var DADOS=[["Clonazepam",1772727,"Ansiolíticos (benzodiazepínicos): clonazepam, alprazolam, diazepam, lorazepam, bromazepam"],["Zolpidem",1180424,"Hipnóticos: zolpidem e outros medicamentos para insônia"],["Escitalopram",1105859,"Antidepressivos (ISRS): escitalopram, sertralina, fluoxetina, paroxetina"],["Alprazolam",1081954,"Ansiolíticos (benzodiazepínicos): clonazepam, alprazolam, diazepam, lorazepam, bromazepam"]];
+var MAX=Math.max.apply(null,DADOS.map(function(d){return d[1]}));
+document.getElementById("chart").innerHTML=DADOS.map(function(d){return '<div class="bar" tabindex="0"><div class="bx">'+d[2]+'</div><b>'+d[1].toLocaleString("pt-BR")+'</b><i data-h="'+(d[1]/MAX*100)+'"></i><span>'+d[0]+'</span></div>'}).join("");
+setTimeout(function(){document.querySelectorAll(".bar i").forEach(function(i){i.style.height=i.dataset.h+"%"})},300);
+
+var MEDS=[
+{n:"Clonazepam",c:"Benzodiazepínico",g:"bz",col:"#fb8533",x:20,y:30,b:"Usado em certas epilepsias, no transtorno de pânico e em quadros de ansiedade, com efeito calmante.",r:"Sonolência, queda de atenção e coordenação, risco de quedas, dependência física e abstinência se interrompido de forma abrupta. Soma de efeitos com álcool.",cu:"Tem ação mais prolongada que outros benzodiazepínicos. Mesmo assim, não deve ser suspenso por conta própria."},
+{n:"Alprazolam",c:"Benzodiazepínico",g:"bz",col:"#1b1664",x:50,y:20,b:"Alívio de sintomas de ansiedade e do transtorno de pânico.",r:"Sedação, prejuízo de memória e atenção, dependência e abstinência. Qualquer mudança de dose precisa de orientação.",cu:"É um dos mais vendidos do país e costuma ter uso indicado por tempo limitado."},
+{n:"Zolpidem",c:"Hipnótico",g:"zd",col:"#6bab5f",x:80,y:32,b:"Ajuda a iniciar o sono em casos de insônia, por curtos períodos.",r:"Sonolência no dia seguinte, confusão, amnésia e comportamentos complexos durante o sono (como sonambulismo). Evitar com álcool.",cu:"Deve ser tomado só quando houver tempo para dormir a noite toda."},
+{n:"Escitalopram",c:"Antidepressivo (ISRS)",g:"is",col:"#e0574b",x:30,y:72,b:"Tratamento de depressão e de transtornos de ansiedade.",r:"Náusea, alterações do sono, queda do desejo sexual e sintomas de descontinuação se parado de repente. Atenção em início de tratamento.",cu:"Os efeitos costumam levar algumas semanas para aparecer, e não causa o efeito imediato de um calmante."},
+{n:"Sertralina",c:"Antidepressivo (ISRS)",g:"is",col:"#1f6b3a",x:62,y:76,b:"Usada em depressão, transtorno obsessivo-compulsivo, pânico e estresse pós-traumático.",r:"Desconforto gastrointestinal, insônia ou sonolência, tontura e sintomas de descontinuação.",cu:"Aparece entre os mais relatados em estudo com pacientes de um hospital universitário brasileiro."},
+{n:"Fluoxetina",c:"Antidepressivo (ISRS)",g:"is",col:"#d9645a",x:88,y:70,b:"Depressão, bulimia, TOC e outros quadros, conforme avaliação.",r:"Ansiedade ou agitação no início, alterações do sono e do apetite, náusea, interações com outros medicamentos.",cu:"Fica mais tempo no organismo, o que torna a descontinuação geralmente mais gradual."}];
+var EX={"Clonazepam":{u:"Ação prolongada, por isso o efeito pode persistir no dia seguinte. Não dirija até saber como você reage. Retirada sempre gradual.",l:"Receita azul (lista B1), retida na farmácia."},"Alprazolam":{u:"Ação mais curta e início rápido, o que favorece tolerância e abstinência marcada. Planejar a retirada junto com o médico.",l:"Receita azul (lista B1)."},"Zolpidem":{u:"Tomar só na hora de deitar, com pelo menos 7 a 8 horas disponíveis para dormir. Idosos costumam precisar de dose menor. Uso por curto prazo.",l:"Receita azul (lista B1)."},"Escitalopram":{u:"Efeito completo em 4 a 6 semanas. Doses altas podem alterar o ritmo do coração (intervalo QT): avise se tem problema cardíaco.",l:"Receita branca de controle especial, 2 vias (lista C1)."},"Sertralina":{u:"Tomada com alimento pode reduzir o desconforto no estômago. Avise se usar anticoagulantes ou anti-inflamatórios, pelo risco maior de sangramento.",l:"Receita branca de controle especial, 2 vias (lista C1)."},"Fluoxetina":{u:"Interage com vários remédios (como tramadol, codeína e tamoxifeno) por afetar enzimas do fígado. Informe tudo o que você toma.",l:"Receita branca de controle especial, 2 vias (lista C1)."}};
+MEDS.forEach(function(m){Object.assign(m,EX[m.n])});
+var f=document.getElementById("field");
+MEDS.forEach(function(m,i){var b=document.createElement("button");b.className="bal";b.textContent=m.n;b.style.cssText="left:"+m.x+"%;top:"+m.y+"%;background:"+m.col+";animation-delay:"+(i*.8)+"s";b.onclick=function(){show(m,"b")};f.appendChild(b)});
+function show(m,t){var d=document.getElementById("detail");d.style.display="block";var T={b:["Benefícios",m.b],r:["Riscos",m.r],u:["Uso cuidadoso",m.u],l:["Receita",m.l],cu:["Curiosidades",m.cu]};
+d.innerHTML='<h3 style="margin:0">'+m.n+' <small style="color:var(--mut);font-weight:400">· '+m.c+'</small></h3><div class="tabs">'+Object.keys(T).map(function(k){return '<button class="'+(k==t?"on":"")+'" data-k="'+k+'">'+T[k][0]+'</button>'}).join("")+'</div><p>'+T[t][1]+'</p><div class="links"><a href="'+BL(m.n)+'" target="_blank" rel="noopener">Bula (Anvisa) ↗</a><a href="'+PM+encodeURIComponent(m.n)+'+adverse+effects" target="_blank" rel="noopener">Artigos científicos (PubMed) ↗</a></div>';
+d.querySelectorAll("[data-k]").forEach(function(x){x.onclick=function(){show(m,x.dataset.k)}});d.scrollIntoView({behavior:"smooth",block:"nearest"})}
+
+var SUBS=MEDS.map(function(m){return[m.n,m.g]}).concat([["Álcool","al"],["Tramadol ou codeína (opioides)","op"],["Ibuprofeno e outros anti-inflamatórios","ai"],["Erva-de-São-João","es"]]);
+var RULES={"bz|bz":["Dois benzodiazepínicos juntos","Somam o efeito sedativo e aumentam muito o risco de sonolência intensa, quedas e depressão respiratória. Só com orientação médica clara."],
+"bz|zd":["Benzodiazepínico + hipnótico","Efeitos sedativos somados: risco de sono excessivo, confusão, perda de memória e acidentes. Combinação que exige cuidado."],
+"bz|is":["Benzodiazepínico + antidepressivo ISRS","É combinação que médicos às vezes fazem de propósito, no início do tratamento. Ainda assim há sonolência e alguns ISRS alteram o nível do calmante no corpo. Siga a prescrição."],
+"bz|al":["Benzodiazepínico + álcool","Perigosa. O álcool potencializa a sedação, reduz atenção e coordenação e pode levar a apagões, quedas e depressão respiratória."],
+"zd|zd":["Zolpidem repetido","Repetir ou dobrar a dose aumenta o risco de amnésia, confusão e comportamentos durante o sono."],
+"zd|is":["Hipnótico + antidepressivo ISRS","Pode aumentar sonolência e tontura. O profissional avalia a combinação caso a caso."],
+"zd|al":["Zolpidem + álcool","Perigosa. Aumenta sedação, confusão e comportamentos complexos sem lembrança depois."],
+"is|is":["Dois ISRS juntos","Aumenta o risco da síndrome serotoninérgica (agitação, tremores, febre, diarreia), uma emergência médica. Não combine sem prescrição."],
+"is|al":["ISRS + álcool","Álcool pode piorar a depressão e a ansiedade e aumentar sonolência e tontura, reduzindo o benefício do tratamento."],
+"bz|op":["Benzodiazepínico + opioide","Reguladores emitiram alerta: soma da depressão do sistema nervoso, com sonolência extrema, respiração lenta e coma. Evite sem orientação médica."],
+"op|zd":["Hipnótico + opioide","Aumenta sedação e risco de parada respiratória. Evite sem orientação médica."],
+"al|op":["Álcool + opioide","Muito perigosa: depressão respiratória e risco de morte."],
+"is|op":["ISRS + tramadol/codeína","O tramadol pode causar síndrome serotoninérgica e convulsões com ISRS; a fluoxetina também reduz o efeito da codeína. Pergunte ao farmacêutico."],
+"ai|is":["ISRS + anti-inflamatório","Aumenta o risco de sangramento, sobretudo no estômago. Pergunte ao farmacêutico sobre alternativas para dor."],
+"es|is":["ISRS + erva-de-São-João","Risco de síndrome serotoninérgica. Natural não é sinônimo de seguro: a erva também reduz o efeito de vários medicamentos."],
+"bz|es":["Benzodiazepínico + erva-de-São-João","A erva pode reduzir o nível de alguns calmantes no sangue, como o alprazolam, e alterar o efeito esperado."],
+"al|al":["Álcool com álcool","Escolha duas substâncias diferentes para ver a interação."]};
+var sa=document.getElementById("ia"),sb=document.getElementById("ib");
+[sa,sb].forEach(function(s,k){SUBS.forEach(function(x,i){var o=document.createElement("option");o.value=i;o.textContent=x[0];s.appendChild(o)});s.value=k?6:0});
+document.getElementById("ibtn").onclick=function(){var A=SUBS[sa.value],B=SUBS[sb.value];var k=[A[1],B[1]].sort().join("|");var o={"al|bz":"bz|al","al|zd":"zd|al","al|is":"is|al","is|zd":"zd|is","is|bz":"bz|is","bz|zd":"bz|zd"};var r=RULES[A[1]+"|"+B[1]]||RULES[B[1]+"|"+A[1]]||["Sem alerta específico","Não há alerta geral para essa combinação, mas cada pessoa reage de um jeito. Pergunte ao profissional ou à farmácia."];
+var e=document.getElementById("ires");e.style.display="block";e.innerHTML="<b>"+A[0]+" + "+B[0]+"</b><br><b>"+r[0]+"</b><p>"+r[1]+"</p><small>Explicação geral por classe, sem considerar doses ou sua saúde individual.</small>"};
+
+var OUT=["Diazepam","Lorazepam","Bromazepam","Amitriptilina","Paroxetina","Venlafaxina","Quetiapina","Risperidona","Olanzapina","Haloperidol","Carbonato de lítio","Carbamazepina","Buspirona","Mirtazapina","Duloxetina","Bupropiona","Clomipramina","Nortriptilina","Aripiprazol","Clozapina","Clorpromazina","Lamotrigina","Valproato de sódio","Metilfenidato"];
+document.getElementById("more").innerHTML=OUT.map(function(n){return '<a href="'+BL(n)+'" target="_blank" rel="noopener">'+n+'<small>Ver bula ↗</small></a>'}).join("");
+document.getElementById("mbtn").onclick=function(){var m=document.getElementById("more");m.style.display=m.style.display=="grid"?"none":"grid"};
+
+var Q=[
+["Uma amiga oferece um clonazepam dela porque você está sem dormir. Aceitar?",["Aceito","Não aceito"],1,"Não. O remédio foi escolhido para outra pessoa. Você pode ter contraindicações e interações, e benzodiazepínicos podem causar dependência. Procure um profissional para tratar a insônia."],
+["Você costuma tomar alprazolam sempre que fica ansiosa, sem receita, porque “ajuda na hora”.",["Certo","Errado"],1,"Errado. Usar sem avaliação esconde a causa da ansiedade e aumenta o risco de dependência e abstinência. Um profissional pode indicar opções mais seguras."],
+["Você tem zolpidem prescrito e tomou um copo de vinho no jantar. Pode tomar o comprimido?",["Sim, é pouco","Não, devo evitar"],1,"Evitar. Álcool e zolpidem somam sedação e podem causar confusão e comportamentos sem lembrança. Pergunte ao médico antes."],
+["Faz 3 semanas que você toma escitalopram, mas se sente melhor. Você para por conta própria.",["Certo","Errado"],1,"Errado. Melhorar pode ser sinal de que o tratamento funciona. Parar de repente pode causar sintomas de descontinuação ou recaída; qualquer mudança deve ser combinada com quem prescreveu."],
+["Você toma sertralina e começou a sentir tontura e náusea fortes. O que fazer?",["Ignorar, deve passar","Contar ao profissional"],1,"Relate. Alguns efeitos melhoram, mas outros pedem ajuste de dose ou troca. Observar o corpo e avisar faz parte do tratamento."],
+["Um colega diz que fluoxetina e outro antidepressivo “juntos funcionam melhor”. Tomar os dois?",["Sim, tomo os dois","Só se um profissional prescrever"],1,"Só com prescrição. Combinar antidepressivos pode causar síndrome serotoninérgica, uma emergência médica."],
+["Você esqueceu a dose do antidepressivo e lembrou só à noite. Toma duas de uma vez?",["Sim, para compensar","Não, consulto a bula ou o farmacêutico"],1,"Não dobre por conta própria. A orientação muda conforme o medicamento e o horário; a bula e o farmacêutico indicam o melhor caminho."],
+["Você tomou zolpidem à 1h e acordou às 5h. Pode dirigir para o trabalho?",["Sim, já acordei","Não, ainda pode haver efeito"],1,"Não. Sem o tempo completo de sono, o efeito do zolpidem pode persistir e prejudicar reflexos e atenção."],
+["Você toma clonazepam há mais de um ano e quer parar de uma vez. Qual a melhor opção?",["Parar de uma vez","Combinar retirada gradual com o médico"],1,"A retirada deve ser gradual. Parar de repente pode causar ansiedade intensa, insônia e até convulsões."],
+["Sobraram remédios vencidos em casa. Onde descartar?",["No lixo comum ou no vaso","Em um ponto de coleta de farmácia ou unidade de saúde"],1,"Medicamentos no lixo comum ou no esgoto contaminam o ambiente e podem ser encontrados por crianças. Use os pontos de coleta."]];
+var qi=0,sc=0,sim=document.getElementById("sim");
+function renderQ(){document.getElementById("prog").style.width=(qi/Q.length*100)+"%";
+if(qi>=Q.length){sim.innerHTML="<h3>Você acertou "+sc+" de "+Q.length+"</h3><p>O mais importante: remédio de psicotrópico é pessoal, tem interações e deve ser ajustado só com profissional.</p><button class='btn pri' onclick='qi=0;sc=0;renderQ()'>Refazer</button>";return}
+var q=Q[qi];sim.innerHTML="<p><b>"+(qi+1)+"/"+Q.length+"</b> · "+q[0]+"</p>"+q[1].map(function(o,i){return '<button class="btn opt" data-i="'+i+'">'+o+'</button>'}).join("")+'<div class="fb" id="fb"></div>';
+sim.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){var ok=+b.dataset.i==q[2];if(ok)sc++;sim.querySelectorAll(".opt").forEach(function(x){x.disabled=true});var fb=document.getElementById("fb");fb.className="fb "+(ok?"ok":"no");fb.style.display="block";fb.innerHTML="<b>"+(ok?"Isso mesmo!":"Atenção!")+"</b> "+q[3]+"<br><br><button class='btn pri' id='nx'>"+(qi==Q.length-1?"Ver resultado":"Próxima")+"</button>";document.getElementById("nx").onclick=function(){qi++;renderQ()}}})}
+renderQ();
+
+var HQ=[
+["Como você está agora?",[["Em crise ou com risco de me machucar","c"],["Preocupada(o), mas estou segura(o)","p"],["Tranquila(o), quero me informar","i"]]],
+["Qual é sua principal necessidade?",[["Conversar com alguém","t"],["Tratamento ou diagnóstico","d"],["Dúvida sobre meus remédios","m"],["Entender o assunto","i"]]],
+["Você usa psicotrópico sem receita ou em dose diferente da prescrita?",[["Sim","s"],["Não","n"],["Não uso nenhum","z"]]],
+["Que tipo de atendimento prefere?",[["Presencial, pelo SUS","u"],["Online ou por telefone","o"],["Prefiro apenas informação","f"]]]];
+var RES={crise:["Apoio imediato","Se tomou dose a mais de qualquer remédio, ligue para o Disque-Intoxicação (0800 722 6001) ou 192. Ligue 188 (CVV, 24h, gratuito) ou 192 (SAMU). Se houver risco imediato, vá à UPA ou ao pronto-socorro mais próximo ou peça ajuda a alguém que esteja perto."],
+caps:["CAPS e Unidade Básica de Saúde (SUS)","Procure a UBS do seu bairro ou um CAPS (Centro de Atenção Psicossocial), que atende sem custo. Leve a lista dos remédios que usa."],
+farm:["Farmacêutico, médico e bula","Tire dúvidas com o farmacêutico ou com quem prescreveu. Não pare nem altere a dose sozinho, e consulte a bula no Bulário da Anvisa."],
+cvv:["Conversa de apoio","O CVV (188 ou cvv.org.br) oferece escuta gratuita e sigilosa por telefone e chat."],
+info:["Informação confiável","Explore as seções deste site e o Bulário da Anvisa. Se algo parecer preocupante, converse com um profissional."]};
+var ha=[],hq=0,hp=document.getElementById("help");
+function hrender(){document.getElementById("hprog").style.width=(hq/HQ.length*100)+"%";
+if(hq>=HQ.length){var A=ha,r=[];
+if(A[0]=="c"){r=["crise","cvv","caps"]}
+else{if(A[2]=="s")r.push("farm");if(A[1]=="d"||A[3]=="u")r.push("caps");if(A[1]=="m"&&r.indexOf("farm")<0)r.push("farm");if(A[1]=="t"||A[3]=="o"||A[0]=="p")r.push("cvv");if(!r.length||A[1]=="i"||A[3]=="f")r.push("info")}
+hp.innerHTML="<h3>Caminhos sugeridos</h3>"+r.map(function(k){return "<div class='res' style='display:block;margin-bottom:10px'><b>"+RES[k][0]+"</b><br>"+RES[k][1]+"</div>"}).join("")+"<button class='btn pri' onclick='ha=[];hq=0;hrender()'>Refazer</button>";return}
+var q=HQ[hq];hp.innerHTML="<p><b>"+(hq+1)+"/4</b> · "+q[0]+"</p>"+q[1].map(function(o){return '<button class="btn opt" data-v="'+o[1]+'">'+o[0]+'</button>'}).join("");
+hp.querySelectorAll(".opt").forEach(function(b){b.onclick=function(){ha.push(b.dataset.v);hq++;hrender()}})}
+hrender();
+</script>
+</body>
+</html>
